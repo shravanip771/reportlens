@@ -68,9 +68,23 @@ Tested with `evaluate.py` using base `search(..., k = 10)` hybrid retrieval (Vec
 
 ## Screenshots
 
-- **Executive Overview Dashboard:** *<!-- Add screenshot: docs/overview.png -->* `(placeholder — screenshot to be added)`
-- **TCS vs. Infosys Comparison:** *<!-- Add screenshot: docs/comparison.png -->* `(placeholder — screenshot to be added)`
-- **Ask the Reports (Cited Answer & Source Passages):** *<!-- Add screenshot: docs/ask_reports.png -->* `(placeholder — screenshot to be added)`
+### Executive Overview Dashboard
+![Executive Overview Dashboard](docs/overview.PNG)
+
+### TCS vs. Infosys Comparison
+![TCS vs. Infosys Comparison](docs/comparison.PNG)
+
+### Ask the Reports — Query Interface
+![Ask the Reports Query Interface](docs/ask_report.PNG)
+
+### Cited Analyst Brief — Executive Summary (`TCS vs Infosys AI, FY2025?`)
+![Cited Analyst Brief — Executive Summary](docs/ask_report%201.PNG)
+
+### Cited Analyst Brief — Key Details & Numbers
+![Cited Analyst Brief — Key Details and Numbers](docs/ask_report%202.PNG)
+
+### Cited Analyst Brief — Nuances / Risks / Outlook & Supporting Passages
+![Cited Analyst Brief — Nuances, Risks, Outlook and Supporting Passages](docs/ask_report%203.PNG)
 
 ---
 
@@ -78,8 +92,8 @@ Tested with `evaluate.py` using base `search(..., k = 10)` hybrid retrieval (Vec
 
 1. **Clone the repository and enter the folder:**
    ```powershell
-   git clone <your-repo-url>
-   cd annual-report-analyst
+   git clone https://github.com/shravanip771/reportlens.git
+   cd reportlens
    ```
 
 2. **Create and activate a virtual environment, then install dependencies:**

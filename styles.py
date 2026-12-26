@@ -334,12 +334,31 @@ div[data-testid="stRadio"] label div:first-child {
     box-shadow: 0 16px 36px rgba(0, 0, 0, 0.35);
 }
 .rl-answer-head {
+    display: inline-block;
+    background: #C8FF4D;
+    color: #0A0C10 !important;
     font-size: 11px;
     font-weight: 800;
     text-transform: uppercase;
-    letter-spacing: 1px;
-    color: var(--navy);
+    letter-spacing: 0.8px;
+    padding: 4px 12px;
+    border-radius: 999px;
     margin-bottom: 12px;
+}
+[data-testid="stVerticalBlockBorderWrapper"] [data-testid="stMarkdownContainer"] p,
+[data-testid="stVerticalBlockBorderWrapper"] [data-testid="stMarkdownContainer"] li {
+    color: var(--gray);
+    font-size: 14.5px;
+    line-height: 1.72;
+}
+[data-testid="stVerticalBlockBorderWrapper"] [data-testid="stMarkdownContainer"] strong {
+    color: #FFFFFF;
+}
+[data-testid="stVerticalBlockBorderWrapper"] [data-testid="stMarkdownContainer"] code {
+    background: rgba(54, 236, 222, 0.14);
+    color: var(--mint);
+    padding: 1px 6px;
+    border-radius: 6px;
 }
 .rl-source {
     background: var(--navy);
@@ -348,6 +367,7 @@ div[data-testid="stRadio"] label div:first-child {
     padding: 13px 16px;
     margin-bottom: 10px;
     font-size: 13px;
+    line-height: 1.6;
     color: var(--gray);
 }
 
